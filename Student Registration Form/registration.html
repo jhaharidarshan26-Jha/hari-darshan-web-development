@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration Form</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            width: 70%;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h1, h2 {
+            text-align: center;
+            color: navy;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"] {
+            width: auto;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: blue;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: lightblue;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Registration Form</h1>
+
+        <form onsubmit="event.preventDefault(); alert('Registration Successful!');">
+
+            <!-- Name -->
+            <label>Full Name:</label>
+
+            <input type="text"
+                   name="name"
+                   placeholder="Enter your name"
+                   required>
+
+            <!-- Email -->
+            <label>Email Address:</label>
+
+            <input type="email"
+                   name="email"
+                   placeholder="Enter your email"
+                   required>
+
+            <!-- Phone -->
+            <label>Phone Number:</label>
+
+            <input type="tel"
+                   name="phone"
+                   placeholder="Enter 10 digit phone number"
+                   pattern="[0-9]{10}"
+                   required>
+
+            <!-- Date of Birth -->
+            <label>Date of Birth:</label>
+
+            <input type="date"
+                   name="dob"
+                   required>
+
+            <!-- Gender -->
+            <label>Gender:</label>
+
+            <input type="radio"
+                   name="gender"
+                   value="Male"
+                   required>
+            Male
+
+            <input type="radio"
+                   name="gender"
+                   value="Female">
+            Female
+
+            <input type="radio"
+                   name="gender"
+                   value="Other">
+            Other
+
+            <!-- Course -->
+            <label>Select Course:</label>
+
+            <select name="course" required>
+
+                <option value="">Select Course</option>
+
+                <option>B.Tech CSE</option>
+
+                <option>B.Tech IT</option>
+
+                <option>B.Tech Mechanical</option>
+
+                <option>B.Tech Civil</option>
+
+            </select>
+
+            <!-- Submit Button -->
+            <button type="submit">
+                Submit Registration
+            </button>
+
+        </form>
+
+        <h2>Student Details Table</h2>
+
+        <table>
+
+            <tr>
+                <th>Name</th>
+                <th>Roll Number</th>
+                <th>Course</th>
+            </tr>
+
+            <tr>
+                <td>Rahul Kumar</td>
+                <td>101</td>
+                <td>B.Tech CSE</td>
+            </tr>
+
+            <tr>
+                <td>Aman Sharma</td>
+                <td>102</td>
+                <td>B.Tech IT</td>
+            </tr>
+
+            <tr>
+                <td>Priya Singh</td>
+                <td>103</td>
+                <td>B.Tech CSE</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+</html>

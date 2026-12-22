@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rungta University - Official Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="branding">
+            <img src="https://imgs.search.brave.com/N8Q3mcVRXJX7ruRV3_KvfcP2TxQlqGxY-CaoCXLdXfQ/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMubnBmcy5jby9h/Y2NvdW50cy80NDMv/Y29uZmlnL2xvZ29f/MTc1Mjc1NTM3NS5w/bmc" alt="Rungta Logo">
+            <div>
+                <h2>RUNGTA</h2>
+                <p>INTERNATIONAL SKILLS UNIVERSITY</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#about">About Us</a>
+            <a href="#schools">Schools</a>
+            <a href="#rankings">Why Rungta</a>
+            <a href="#admissions">Admissions</a>
+            <a href="#about">Happenings</a>
+            <a href="#about">Life At Rungta</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <!-- LEFT DEPARTMENT MENU -->
+        <aside class="departments">
+            <h3>Our Schools</h3>
+            <a href="#schools">Engineering</a>
+            <a href="#schools">Information Technology</a>
+            <a href="#schools">Management & Commerce</a>
+            <a href="#schools">Pharmacy</a>
+            <a href="#schools">Life Sciences</a>
+            <a href="#schools">Law</a>
+            <a href="#schools">Education</a>
+            <a href="#schools">Research</a>
+            <a href="#schools">Skills</a>
+            <a href="#schools">Humanities</a>
+        </aside>
+
+        <!-- MAIN BANNER -->
+        <div class="banner">
+
+            <div class="banner-content">
+                <span class="number">1<sup>st</sup></span>
+
+                <h1>Central India's</h1>
+                <h2>Future-Ready University</h2>
+
+                <p>
+                    Building Skills, Knowledge and Future Leaders
+                </p>
+
+                <a href="#about" class="banner-btn">
+                    Discover More
+                </a>
+            </div>
+
+        </div>
+
+        <!-- ADMISSION FORM -->
+        <div class="admission-box" id="admissions">
+
+            <h2>Admissions Open 2026-27</h2>
+
+            <form onsubmit="submitForm(event)">
+
+                <input type="text"
+                    placeholder="Enter Name *"
+                    required>
+
+                <input type="email"
+                    placeholder="Enter Email Address *"
+                    required>
+
+                <input type="tel"
+                    placeholder="Enter Mobile Number *"
+                    pattern="[0-9]{10}"
+                    required>
+
+                <select required>
+                    <option value="">Select State *</option>
+                    <option>Chhattisgarh</option>
+                    <option>Bihar</option>
+                    <option>Madhya Pradesh</option>
+                    <option>Jharkhand</option>
+                    <option>Uttar Pradesh</option>
+                </select>
+
+                <select required>
+                    <option value="">Select City *</option>
+                    <option>Bhilai</option>
+                    <option>Raipur</option>
+                    <option>Darbhanga</option>
+                    <option>Patna</option>
+                    <option>Indore</option>
+                </select>
+
+                <select required>
+                    <option value="">Select Department *</option>
+                    <option>Engineering</option>
+                    <option>Management</option>
+                    <option>Pharmacy</option>
+                    <option>Computer Science</option>
+                </select>
+
+                <select required>
+                    <option value="">Select Course *</option>
+                    <option>B.Tech</option>
+                    <option>M.Tech</option>
+                    <option>MBA</option>
+                    <option>BCA</option>
+                    <option>MCA</option>
+                </select>
+
+                <label class="consent">
+                    <input type="checkbox" required>
+                    I agree to receive admission-related
+                    communication from the university.
+                </label>
+
+                <button type="submit">SUBMIT</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- QUICK LINKS -->
+    <section class="quick-links">
+
+        <div class="quick-card">
+            <h2>🏢</h2>
+            <h3>RU PLACEMENTS</h3>
+            <a href="#about">Read More →</a>
+        </div>
+
+        <div class="quick-card">
+            <h2>🏆</h2>
+            <h3>RU RANKING</h3>
+            <a href="#rankings">Read More →</a>
+        </div>
+
+        <div class="quick-card">
+            <h2>🎓</h2>
+            <h3>ADMISSION PROCEDURE</h3>
+            <a href="#admissions">Read More →</a>
+        </div>
+
+    </section>
+
+    <!-- APPROVALS SECTION -->
+    <section class="approvals">
+
+        <h1>Approvals & Affiliations</h1>
+
+        <div class="approval-container">
+
+            <div class="approval-card">
+                <h2>🏛️</h2>
+                <p>Government Recognition</p>
+            </div>
+
+            <div class="approval-card">
+                <h2>🎓</h2>
+                <p>Higher Education</p>
+            </div>
+
+            <div class="approval-card">
+                <h2>📚</h2>
+                <p>Academic Excellence</p>
+            </div>
+
+            <div class="approval-card">
+                <h2>🏅</h2>
+                <p>Research Recognition</p>
+            </div>
+
+            <div class="approval-card">
+                <h2>💡</h2>
+                <p>Innovation</p>
+            </div>
+
+            <div class="approval-card">
+                <h2>🚀</h2>
+                <p>Startup India</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <h1>About Rungta University</h1>
+
+        <p>
+            Rungta University aims to develop future-ready
+            professionals through quality education, practical
+            learning and industry-oriented programmes.
+
+            The university focuses on academic excellence,
+            innovation, research and overall student development.
+        </p>
+
+        <p>
+            Our objective is to provide students with the knowledge,
+            skills and confidence required to succeed in a changing
+            professional world.
+        </p>
+
+    </section>
+
+    <!-- RANKING SECTION -->
+    <section class="rankings" id="rankings">
+
+        <h1>Rankings & Achievements</h1>
+
+        <div class="ranking-container">
+
+            <div class="ranking-card">
+                <span>101–150</span>
+                <h2>NIRF</h2>
+                <p>Innovation Ranking Band</p>
+            </div>
+
+            <div class="ranking-card">
+                <span>DIAMOND</span>
+                <h2>QS I-GAUGE</h2>
+                <p>Diamond Rating</p>
+            </div>
+
+            <div class="ranking-card">
+                <span>18th</span>
+                <h2>RANKING</h2>
+                <p>Institutional Recognition</p>
+            </div>
+
+            <div class="ranking-card">
+                <span>GOLD</span>
+                <h2>EXCELLENCE</h2>
+                <p>Academic Achievement</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SCHOOLS SECTION -->
+    <section class="schools" id="schools">
+
+        <h1>Explore Our Schools</h1>
+
+        <div class="school-container">
+
+            <div class="school-card">
+                <h2>💻</h2>
+                <h3>Engineering</h3>
+                <p>Technology and Innovation</p>
+            </div>
+
+            <div class="school-card">
+                <h2>📊</h2>
+                <h3>Management</h3>
+                <p>Business and Leadership</p>
+            </div>
+
+            <div class="school-card">
+                <h2>💊</h2>
+                <h3>Pharmacy</h3>
+                <p>Healthcare and Research</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <h2>RUNGTA UNIVERSITY</h2>
+
+        <p>Bhilai, Chhattisgarh, India</p>
+
+        <p>
+            Website:
+            <a href="https://rungta.ac.in/" target="_blank">
+                www.rungta.ac.in
+            </a>
+        </p>
+
+        <p>© 2026 Rungta University Website | Created by Sudarshan</p>
+
+    </footer>
+
+    <script>
+        function submitForm(event) {
+            event.preventDefault();
+
+            alert("Thank you! Your enquiry form has been submitted.");
+
+            event.target.reset();
+        }
+    </script>
+
+</body>
+</html>
